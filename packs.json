@@ -15,5 +15,61 @@
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/raw/refs/heads/main/mellstroy_forblitz.bnk.dvpl",
     "preview_url": ""
+  },
+  {
+    "name": "actor pc",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_actor_pc.bnk.dvpl",
+    "preview_url": "",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz"
+  },
+  {
+    "name": "crew-voice-male pc",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_crew_voice_male_pc.bnk.dvpl",
+    "preview_url": "",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz"
+  },
+  {
+    "name": "gup udilshik pc",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_udilshik_pc.bnk.dvpl",
+    "preview_url": "",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz"
+  },
+  {
+    "name": "honeybagder18 pc",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_honeybagder18_pc.bnk.dvpl",
+    "preview_url": "",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz"
+  },
+  {
+    "name": "kal-tsit-crewvoice pc",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_kal_tsit_crewvoice_pc.bnk.dvpl",
+    "preview_url": "",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz"
+  },
+  {
+    "name": "kei-voiceover pc",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_kei_voiceover_pc.bnk.dvpl",
+    "preview_url": "",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz"
+  },
+  {
+    "name": "marmok pc",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_marmok_pc.bnk.dvpl",
+    "preview_url": "",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz"
+  },
+  {
+    "name": "springtrapcrew pc",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_springtrapcrew_pc.bnk.dvpl",
+    "preview_url": "",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz"
   }
 ]
