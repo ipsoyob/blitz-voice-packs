@@ -911,5 +911,110 @@
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_voennyh_iz_s_t_a_l_k_e_r.bnk.dvpl",
     "preview_url": ""
+  },
+  {
+    "name": "GuP (Alice Shimada из All Star University)",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_alice_shimada_iz_all_star_university.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Озвучка «Sabaton» для World of Tanks Blitz",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_sabaton_dlya_world_of_tanks_blitz.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Озвучка «Балуев» для World of Tanks Blitz.",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_baluev_dlya_world_of_tanks_blitz.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Озвучка деда",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_deda.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Озвучка «Катюша",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_katyusha.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Озвучка «Макс фон Кригер",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_maks_fon_kriger.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Озвучка «Адмирал Хиппер",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_admiral_hipper.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Украинская озвучка экипажа «Олеся",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ukrainskaya_ozvuchka_ekipazha_olesya.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Озвучка «Бандиты из Сталкера",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_bandity_iz_stalkera.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Озвучка «Senko",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_senko.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Элайза Дэй",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_elayza_dey.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Atago",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_atago.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Корбен Даллас ББ2021",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_korben_dallas_bb2021.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Duke Nukem Forever",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_duke_nukem_forever.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Последний ваффентрагер",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_posledniy_vaffentrager.bnk.dvpl",
+    "preview_url": ""
   }
 ]
