@@ -63,7 +63,8 @@
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_marmok_pc.bnk.dvpl",
     "preview_url": "",
     "description": "Озвучка с ForBlitz",
-    "source": "forblitz"
+    "source": "forblitz",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voiceover-marmok/10162"
   },
   {
     "name": "springtrapcrew pc",
@@ -77,1035 +78,1183 @@
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_dzho_barbaro.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-crew-joe-barbaro/28176"
   },
   {
     "name": "Kafka. Honkai: Star Rail",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_kafka_honkai_star_rail.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voiceover-kafka-honkai-star-rail/28173"
   },
   {
     "name": "Lappland из Arknights",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_lappland_iz_arknights.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crewvoiceover-lappland-from-arknights/28171"
   },
   {
     "name": "Coldshot» Arknights",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_coldshot_arknights.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voice-acting-coldshot-arknights/28120"
   },
   {
     "name": "от стримера DOLF_HASKIN",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ot_strimera_dolf_haskin.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-of-the-crew-from-the-dolf-haskin-streamer/28114"
   },
   {
     "name": "от k0sh34ka #2 | Доминирующий голос",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ot_k0sh34ka_2_dominiruyuschiy_golos.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-of-the-crew-by-k0sh34ka-2-dominant-voice/28068"
   },
   {
     "name": "Макс фон Кригер» из события «Ваффентрагер: Резонанс",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_maks_fon_kriger_iz_sobytiya_vaffentrager_rezonans.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-of-the-crew-max-von-krieger-from-the-event-waffentrager-resonance/27883"
   },
   {
     "name": "Texas the Omerthosa из Arknights",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_texas_the_omerthosa_iz_arknights.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-for-texas-the-omerthosa-crew-from-arknights/27826"
   },
   {
     "name": "Серийная Модель J» [Дроны Убийцы]",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_seriynaya_model_j_drony_ubiytsy.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-of-the-serial-model-j-crew-murder-drones/25811"
   },
   {
     "name": "Ultrakill",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ultrakill.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-of-the-ultrakill-crew/25807"
   },
   {
     "name": "Озвучка «Девушки и танки за 20 минут» от iMiles",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_devushki_i_tanki_za_20_minut_ot_imiles.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-crew-of-girls-and-tanks-in-20-minutes-by-imiles/25343"
   },
   {
     "name": "Меллстрой",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_mellstroy.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-crew-mellstroy/25168"
   },
   {
     "name": "Русская озвучка экипажа из War Thunder",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_russkaya_ozvuchka_ekipazha_iz_war_thunder.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/russian-voiceover-of-the-crew-from-war-thunder/24336"
   },
   {
     "name": "Озвучка «Gawr Gura",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_gawr_gura.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-of-gawr-gura/24327"
   },
   {
     "name": "Британская озвучка экипажа от WarThunder",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_britanskaya_ozvuchka_ekipazha_ot_warthunder.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/the-british-voiceover-of-the-crew-from-warthunder/24202"
   },
   {
     "name": "Хорнет из Hollow Knight",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_hornet_iz_hollow_knight.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-of-the-crew-of-hornet-of-hollow-knight/23962"
   },
   {
     "name": "Снайпер из Team Fortress 2",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_snayper_iz_team_fortress_2.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-of-the-crew-of-sniper-from-team-fortress-2/23881"
   },
   {
     "name": "Инженер из Team Fortress 2",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_inzhener_iz_team_fortress_2.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-of-the-crew-of-engineer-from-team-fortress-2/23566"
   },
   {
     "name": "Русская озвучка экипажа из Tank Company",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_russkaya_ozvuchka_ekipazha_iz_tank_company.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/russian-voiceover-of-the-crew-from-tank-company/23330"
   },
   {
     "name": "от Стаса DWS",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ot_stasa_dws.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-of-the-crew-by-stas-dws/23099"
   },
   {
     "name": "Украинская озвучка экипажа",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ukrainskaya_ozvuchka_ekipazha.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/ukrainian-voice-acting-of-the-crew/23044"
   },
   {
     "name": "Озвучка Legenda Gomel",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_legenda_gomel.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-by-legenda-gomel/22779"
   },
   {
     "name": "Озвучка Call of Duty",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_call_of_duty.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/call-of-duty-voice-acting/22611"
   },
   {
     "name": "Озвучка из аниме Становясь волшебницей",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_iz_anime_stanovyas_volshebnitsey.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-from-the-anime-becoming-a-sorceress/22543"
   },
   {
     "name": "от КОШЕЧКИ (k0sh34ka)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ot_koshechki_k0sh34ka.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-of-the-crew-from-kitty-k0sh34ka/22456"
   },
   {
     "name": "Флиртующая озвучка экипажа от ANNANESTTEROVA V.2",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_flirtuyuschaya_ozvuchka_ekipazha_ot_annanestterova_v_2.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/flirty-crew-voiceover-from-annanestterova-v-2/22190"
   },
   {
     "name": "от «KASTET",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ot_kastet.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-for-the-kastet-crew/21922"
   },
   {
     "name": "Гусь из Atomic Heart",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gus_iz_atomic_heart.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-of-the-goose-from-atomic-heart-crew/21799"
   },
   {
     "name": "Бэтмен Стёбный Рыцарь",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_betmen_styobnyy_rytsar.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-for-the-crew-of-batman-the-mocking-knight/21606"
   },
   {
     "name": "БИЛЛ ШИФР",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_bill_shifr.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-of-the-bill-cipher-crew/21180"
   },
   {
     "name": "Шиканоко Ноко",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_shikanoko_noko.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/shikanoko-noko-crew-voice/20954"
   },
   {
     "name": "Красная Фурия",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_krasnaya_furiya.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-of-the-red-fury-crew/20835"
   },
   {
     "name": "Милая озвучка экипажа от ANNANESTTEROVA V.1",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_milaya_ozvuchka_ekipazha_ot_annanestterova_v_1.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/cute-crew-voiceover-from-annanestterova-v-1/20827"
   },
   {
     "name": "Танковый привоз",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_tankovyy_privoz.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-crew-tank-delivery/20384"
   },
   {
     "name": "из Метро",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_iz_metro.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voices-from-the-metro/20008"
   },
   {
     "name": "Ария",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ariya.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-crew-aria/19971"
   },
   {
     "name": "Ледяные Великаны",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ledyanye_velikany.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-crew-ice-giants/19863"
   },
   {
     "name": "Последний Ваффентрагер 2020",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_posledniy_vaffentrager_2020.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voice-the-last-waffentrager-2020/19777"
   },
   {
     "name": "Tom Clancy&#39;s EndWar",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_tom_clancy_39_s_endwar.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voice-tom-clancy-s-endwar/19378"
   },
   {
     "name": "Новая озвучка экипажа Portal 2",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_novaya_ozvuchka_ekipazha_portal_2.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/new-crew-voice-from-portal-2/19336"
   },
   {
     "name": "War Thunder",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_war_thunder.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-of-the-war-thunder-crew/19246"
   },
   {
     "name": "Уникальная детская озвучка экипажа",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_unikalnaya_detskaya_ozvuchka_ekipazha.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/unique-children-s-voice-acting-of-the-crew/19226"
   },
   {
     "name": "Стальной охотник",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_stalnoy_ohotnik.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-of-the-steel-hunter-crew/18938"
   },
   {
     "name": "Шерлок Холмс",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_sherlok_holms.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-of-the-sherlock-holmes-crew/18926"
   },
   {
     "name": "Антон Шастун",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_anton_shastun.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-crew-anton-shastun/18757"
   },
   {
     "name": "Женская озвучка экипажа от MicroMeow",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_zhenskaya_ozvuchka_ekipazha_ot_micromeow.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/female-crew-voice-acting-from-micromeow/18716"
   },
   {
     "name": "Кощей Бессильный.",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_koschey_bessilnyy.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-by-the-crew-of-koschey-the-powerless/18632"
   },
   {
     "name": "Тиран Царевич",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_tiran_tsarevich.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voice-of-the-crew-tiran-tsarevich/18621"
   },
   {
     "name": "Большие гонки",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_bolshie_gonki.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-of-the-big-race-crew/18600"
   },
   {
     "name": "Английская озвучка Steel Foxes",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_angliyskaya_ozvuchka_steel_foxes.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/english-voice-acting-steel-foxes/18568"
   },
   {
     "name": "Озвучка Царство Теней - Катрина",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_tsarstvo_teney_katrina.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-kingdom-of-shadows-katrina/18561"
   },
   {
     "name": "Бомбящий школьник",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_bombyaschiy_shkolnik.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-crew-angry-schoolboy/17844"
   },
   {
     "name": "Cyberpunk 2077",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_cyberpunk_2077.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-crew-cyberpunk-2077/17811"
   },
   {
     "name": "Лапенко",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_lapenko.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-crew-lapenko/17796"
   },
   {
     "name": "Atomic Heart",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_atomic_heart.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-crew-atomic-heart/17787"
   },
   {
     "name": "Пётр Лопахин",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_pyotr_lopahin.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voice-pyotr-lopakhin/17751"
   },
   {
     "name": "Озвучка три богатыря",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_tri_bogatyrya.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voice-three-bogatyrya/17726"
   },
   {
     "name": "Взрослая озвучка экипажа от WoTKino",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_vzroslaya_ozvuchka_ekipazha_ot_wotkino.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/adult-voice-crew-from-wotkino/17709"
   },
   {
     "name": "Демис Карибидис",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_demis_karibidis.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voice-demis-karibidis/17249"
   },
   {
     "name": "ХАРЛАМОВ",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_harlamov.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voice-kharlamov/17218"
   },
   {
     "name": "El Comentante",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_el_comentante.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voice-el-comentante/17211"
   },
   {
     "name": "Корзиныч",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_korzinych.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voice-korzinych/17170"
   },
   {
     "name": "А.Балуев",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_a_baluev.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voice-a-baluev/17097"
   },
   {
     "name": "Арнольд Шварценеггер",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_arnold_shvartsenegger.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voiceover-arnold-schwarzenegger/17028"
   },
   {
     "name": "Крутотенечка",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_krutotenechka.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voice-krutotenechka/16999"
   },
   {
     "name": "Актёр",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_aktyor.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-crew-akter/16721"
   },
   {
     "name": "Postal 3",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_postal_3.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/postal-3-crew-voice-acting/16711"
   },
   {
     "name": "Озвучка тыквенный переполох",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_tykvennyy_perepoloh.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/pumpkin-panic-voiceover/16272"
   },
   {
     "name": "от Дмитрия Пучкова (Гоблина)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ot_dmitriya_puchkova_goblina.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voice-acting-from-dmitry-puchkov-goblin/16142"
   },
   {
     "name": "Озвучка «Тридевятое царство (кощей бессмертный)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_tridevyatoe_tsarstvo_koschey_bessmertnyy.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-far-far-away-kingdom-koschei-the-deathless/16023"
   },
   {
     "name": "Озвучка «Тридевятое царство (баба яга)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_tridevyatoe_tsarstvo_baba_yaga.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-far-far-away-kingdom-baba-yaga/16015"
   },
   {
     "name": "Озвучка «Атмосферный Командир",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_atmosfernyy_komandir.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-atmospheric-commander/14084"
   },
   {
     "name": "Эрмелинда Юнг",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ermelinda_yung.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-of-the-crew-ermelinda-jung/14073"
   },
   {
     "name": "Женская озвучка экипажа из World of Tanks",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_zhenskaya_ozvuchka_ekipazha_iz_world_of_tanks.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/female-voiceover-from-world-of-tanks/14025"
   },
   {
     "name": "Мужская озвучка экипажа из World of Tanks",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_muzhskaya_ozvuchka_ekipazha_iz_world_of_tanks.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/male-voiceover-from-world-of-tanks/14017"
   },
   {
     "name": "Михаил Галустян",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_mihail_galustyan.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-mikhail-galustyan/13002"
   },
   {
     "name": "Озвучка «Громовые орудия",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_gromovye_orudiya.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-thunder-guns/10631"
   },
   {
     "name": "Озвучка Girls und Panzer (Удильщик)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_girls_und_panzer_udilschik.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-from-girls-und-panzer-anglerfish/11855"
   },
   {
     "name": "Озвучка из S.T.A.L.K.E.R",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_iz_s_t_a_l_k_e_r.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-from-s-t-a-l-k-e-r/11841"
   },
   {
     "name": "Озвучка Бандитов из S.T.A.L.K.E.R",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_banditov_iz_s_t_a_l_k_e_r.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-bandits-from-s-t-a-l-k-e-r-11833/11833"
   },
   {
     "name": "Озвучка Космодесанта из WARHAMMER 40K",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_kosmodesanta_iz_warhammer_40k.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-space-marine-from-warhammer-40k/11806"
   },
   {
     "name": "Озвучка Орков из WARHAMMER 40K",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_orkov_iz_warhammer_40k.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-orcs-from-warhammer-40k/11797"
   },
   {
     "name": "Озвучка Живой экипаж для WoT Blitz",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_zhivoy_ekipazh_dlya_wot_blitz.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-acting-live-crew-for-wot-blitz/11788"
   },
   {
     "name": "Женская озвучка «Crazy Foxy",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_zhenskaya_ozvuchka_crazy_foxy.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/female-voiceover-crew-crazy-foxy/11732"
   },
   {
     "name": "Дэдпул",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_dedpul.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/deadpool-crew-voice-acting/11716"
   },
   {
     "name": "Озвучка «Глад Валакас",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_glad_valakas.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-glad-valakas/4805"
   },
   {
     "name": "GuP (Команда «Кролик»)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_komanda_krolik.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-rabbit-team/11096"
   },
   {
     "name": "Озвучка «Jevil» из Deltarune",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_jevil_iz_deltarune.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voice-of-jevil-from-deltarune/11057"
   },
   {
     "name": "Ботаник",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_botanik.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-crew-botanist/11048"
   },
   {
     "name": "Наркоман Павлик",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_narkoman_pavlik.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-crew-drug-addict-pavlik/10932"
   },
   {
     "name": "Восстание машин",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_vosstanie_mashin.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-crew-rise-of-the-machines/10509"
   },
   {
     "name": "GuP (Команда «Кряква»)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_komanda_kryakva.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-mallard-team/10493"
   },
   {
     "name": "Куплинов",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_kuplinov.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voiceover-kuplinov/10459"
   },
   {
     "name": "из фильма «Т-34",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_iz_filma_t_34.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-crew-from-film-t-34/10448"
   },
   {
     "name": "GuP (Команда «Леопон»)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_komanda_leopon.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-leopon-team/10262"
   },
   {
     "name": "Джонни / Johnny",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_dzhonni_johnny.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voiceover-johnny/10227"
   },
   {
     "name": "Полная «Реалистичная озвучка",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_polnaya_realistichnaya_ozvuchka.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/full-realistic-voiceover/10255"
   },
   {
     "name": "GuP (Команда «Бегемот»)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_komanda_begemot.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-hippo-team/10202"
   },
   {
     "name": "из фильма «Ярость",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_iz_filma_yarost.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voiceover-from-the-movie-fury/10185"
   },
   {
     "name": "Озвучка «Корзиныч",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_korzinych.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-korzinych/10155"
   },
   {
     "name": "Озвучка «Медоед / HoneyBadger",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_medoed_honeybadger.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-honey-badger/9914"
   },
   {
     "name": "Озвучка «Sensei - Says",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_sensei_says.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-sensei-says/9614"
   },
   {
     "name": "GuP (Команда «Утка»)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_komanda_utka.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-duck-team/9571"
   },
   {
     "name": "GuP (Команда «Муравьед»)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_komanda_muraved.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-anteater-team/9554"
   },
   {
     "name": "GuP (Команда «Удильщик»)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_komanda_udilschik.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-angler-team/9356"
   },
   {
     "name": "GuP (Рука Осида из школы «BC Freedom Academy»)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_ruka_osida_iz_shkoly_bc_freedom_academy.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-ruka-oshida-from-bc-freedom-academy/8778"
   },
   {
     "name": "GuP (Мари из школы «BC Freedom Academy»)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_mari_iz_shkoly_bc_freedom_academy.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-marie-from-bc-freedom-academy/8771"
   },
   {
     "name": "GuP (Рена Андоу из школы «BC Freedom Academy»)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_rena_andou_iz_shkoly_bc_freedom_academy.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-rena-andou-from-bc-freedom-academy/8759"
   },
   {
     "name": "GuP (Коуме Акабоши из школы «Куромориминэ»)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_koume_akaboshi_iz_shkoly_kuromorimine.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-koume-akaboshi-from-kuromorimine-girls-academy/8753"
   },
   {
     "name": "GuP (Махо Нисидзуми из школы «Куромориминэ»)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_maho_nisidzumi_iz_shkoly_kuromorimine.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-maho-nishizumi-from-kuromorimine-girls-academy/8745"
   },
   {
     "name": "GuP (Эрика Ицуми из школы «Куромориминэ»)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_erika_itsumi_iz_shkoly_kuromorimine.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-erika-itsumi-from-kuromorimine-girls-academy/8738"
   },
   {
     "name": "GuP (Роузхип из школы «Святая Глориана»)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_rouzhip_iz_shkoly_svyataya_gloriana.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-rosehip-from-st-gloriana-girls-college/8719"
   },
   {
     "name": "GuP (Дарджилинг, Ассам и Пеко Оранж из школы «Святая Глориана»)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_dardzhiling_assam_i_peko_oranzh_iz_shkoly_svyataya_gloriana.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-darjeeling-assam-and-orange-pekoe-from-st-gloriana-girls-college/8712"
   },
   {
     "name": "GuP (Клара из школы «Правда»)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_klara_iz_shkoly_pravda.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-klara-from-pravda-girls-high-school/8705"
   },
   {
     "name": "GuP (Нонна из школы «Правда»)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_nonna_iz_shkoly_pravda.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-nonna-from-pravda-girls-high-school/8587"
   },
   {
     "name": "GuP (Катюша из школы «Правда»)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_katyusha_iz_shkoly_pravda.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-katyusha-from-pravda-girls-high-school/8581"
   },
   {
     "name": "GuP (Rumi из All Star University)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_rumi_iz_all_star_university.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-rumi-from-all-star-university/8565"
   },
   {
     "name": "GuP (Megumi из All Star University)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_megumi_iz_all_star_university.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-megumi-from-all-star-university/8516"
   },
   {
     "name": "GuP (Azumi из All Star University)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_azumi_iz_all_star_university.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-azumi-from-all-star-university/8446"
   },
   {
     "name": "Озвучка военных из «S.T.A.L.K.E.R.",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_voennyh_iz_s_t_a_l_k_e_r.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/military-voiceover-from-s-t-a-l-k-e-r/8406"
   },
   {
     "name": "GuP (Alice Shimada из All Star University)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_gup_alice_shimada_iz_all_star_university.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/gup-crew-voiceover-alice-shimada-from-all-star-university/8372"
   },
   {
     "name": "Озвучка «Sabaton» для World of Tanks Blitz",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_sabaton_dlya_world_of_tanks_blitz.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-sabaton-for-world-of-tanks-blitz/8365"
   },
   {
     "name": "Озвучка «Балуев» для World of Tanks Blitz.",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_baluev_dlya_world_of_tanks_blitz.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-baluev-for-world-of-tanks-blitz/8357"
   },
   {
     "name": "Озвучка деда",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_deda.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/grandpa-voiceover/8352"
   },
   {
     "name": "Озвучка «Катюша",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_katyusha.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-katyusha/8142"
   },
   {
     "name": "Озвучка «Макс фон Кригер",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_maks_fon_kriger.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-max-von-krieger/8135"
   },
   {
     "name": "Озвучка «Адмирал Хиппер",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_admiral_hipper.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-admiral-hipper/8124"
   },
   {
     "name": "Украинская озвучка экипажа «Олеся",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ukrainskaya_ozvuchka_ekipazha_olesya.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/ukrainian-crew-voiceover-olesya/8070"
   },
   {
     "name": "Озвучка «Бандиты из Сталкера",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_bandity_iz_stalkera.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-bandits-from-s-t-a-l-k-e-r/7781"
   },
   {
     "name": "Озвучка «Senko",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_senko.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-senko/7765"
   },
   {
     "name": "Элайза Дэй",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_elayza_dey.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voiceover-eliza-day/7535"
   },
   {
     "name": "Atago",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_atago.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voiceover-atago/7406"
   },
   {
     "name": "Корбен Даллас ББ2021",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_korben_dallas_bb2021.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voiceover-korben-dallas-bb2021/7385"
   },
   {
     "name": "Duke Nukem Forever",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_duke_nukem_forever.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voiceover-duke-nukem-forever/7329"
   },
   {
     "name": "Последний ваффентрагер",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_posledniy_vaffentrager.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voiceover-the-last-waffentrager/7323"
   },
   {
     "name": "Казахская озвучка экипажа",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_kazahskaya_ozvuchka_ekipazha.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/kazakh-crew-voiceover/7304"
   },
   {
     "name": "Аниме-озвучка «Акварелька",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_anime_ozvuchka_akvarelka.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/anime-voiceover-akvarelka/7298"
   },
   {
     "name": "Аниме-озвучка экипажа «Prinz Eugen» Azur Lane",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_anime_ozvuchka_ekipazha_prinz_eugen_azur_lane.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/anime-voiceover-crew-prinz-eugen-azur-lane/7283"
   },
   {
     "name": "Siegfried",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_siegfried.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voiceover-siegfried/7274"
   },
   {
     "name": "Aktep",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_aktep.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voiceover-aktep/6289"
   },
   {
     "name": "Озвучка «Английская из ББ",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_angliyskaya_iz_bb.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-english-from-wot-pc/4864"
   },
   {
     "name": "Атмосферная озвучка экипажа от Strategic Music",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_atmosfernaya_ozvuchka_ekipazha_ot_strategic_music.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/atmospheric-crew-voiceover-by-strategic-music/4810"
   },
   {
     "name": "Озвучка «Юрий Гагарин",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_yuriy_gagarin.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-yuri-gagarin/4679"
   },
   {
     "name": "Аниме-озвучка «Алина Рин GuP",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_anime_ozvuchka_alina_rin_gup.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/anime-voiceover-alina-rin-gup/4233"
   },
   {
     "name": "Озвучка «Тестовый клиент World of Tanks 0.8.6",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_testovyy_klient_world_of_tanks_0_8_6.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-world-of-tanks-test-client-0-8-6/3488"
   },
   {
     "name": "Озвучка «Комментатор (Виктор Усепусев)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_kommentator_viktor_usepusev.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-commentator-viktor-usepusev/3483"
   },
   {
     "name": "Озвучка «Чак Норрис",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_chak_norris.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-chuck-norris/3452"
   },
   {
     "name": "Озвучка «Girls und Panzer",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_girls_und_panzer.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/sounds/crew-voiceover-girls-und-panzer/3382"
   }
 ]
