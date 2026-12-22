@@ -71,5 +71,110 @@
     "preview_url": "",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz"
+  },
+  {
+    "name": "Джо Барбаро",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_dzho_barbaro.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Kafka. Honkai: Star Rail",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_kafka_honkai_star_rail.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Lappland из Arknights",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_lappland_iz_arknights.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Coldshot» Arknights",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_coldshot_arknights.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "от стримера DOLF_HASKIN",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ot_strimera_dolf_haskin.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "от k0sh34ka #2 | Доминирующий голос",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ot_k0sh34ka_2_dominiruyuschiy_golos.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Макс фон Кригер» из события «Ваффентрагер: Резонанс",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_maks_fon_kriger_iz_sobytiya_vaffentrager_rezonans.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Texas the Omerthosa из Arknights",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_texas_the_omerthosa_iz_arknights.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Серийная Модель J» [Дроны Убийцы]",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_seriynaya_model_j_drony_ubiytsy.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Ultrakill",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ultrakill.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Озвучка «Девушки и танки за 20 минут» от iMiles",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_devushki_i_tanki_za_20_minut_ot_imiles.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Меллстрой",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_mellstroy.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Русская озвучка экипажа из War Thunder",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_russkaya_ozvuchka_ekipazha_iz_war_thunder.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Озвучка «Gawr Gura",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_gawr_gura.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Британская озвучка экипажа от WarThunder",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_britanskaya_ozvuchka_ekipazha_ot_warthunder.bnk.dvpl",
+    "preview_url": ""
   }
 ]
