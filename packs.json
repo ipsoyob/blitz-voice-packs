@@ -1249,5 +1249,33 @@
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_girls_und_panzer.bnk.dvpl",
     "preview_url": "",
     "page_url": "https://forblitz.ru/mods/sounds/crew-voiceover-girls-und-panzer/3382"
+  },
+  {
+    "name": "Kal&#39;tsit the Esperanta из Arknights",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_kal_39_tsit_the_esperanta_iz_arknights.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Спрингтрап (EN)",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_springtrap_en.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Kei. Blue Archive",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_kei_blue_archive.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Дотторе» из Genshin impact",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_dottore_iz_genshin_impact.bnk.dvpl",
+    "preview_url": ""
   }
 ]
