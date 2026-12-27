@@ -1,1 +1,14 @@
-[]
+{
+  "downloads_count": "12.4K",
+  "ssd_percent": 0,
+  "reviews_url": "https://t.me/putin_blitz",
+  "promo": {
+    "enabled": true,
+    "badge": "КОЛЛАБА",
+    "title": "Заказать свой\nпак озвучки от 200 ₽",
+    "btn_text": "Перейти →",
+    "url": "https://t.me/putin_blitz",
+    "image_url": "",
+    "accent_hex": "#8B5CF6"
+  }
+}
