@@ -1269,5 +1269,21 @@
     "page_url": "https://forblitz.ru/mods/crew-voices/crew-voiceover-trigger-zenless-zone-zero-en/28193/",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_trigger_zenless_zone_zero_en.bnk.dvpl",
     "preview_url": ""
+  },
+  {
+    "name": "Мита из MiSide",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "page_url": "https://forblitz.ru/mods/crew-voices/voiceover-crew-mita-from-miside/28198/",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_mita_iz_miside.bnk.dvpl",
+    "preview_url": ""
+  },
+  {
+    "name": "Сингулярность» (Dead by Daylight)",
+    "description": "Озвучка с ForBlitz",
+    "source": "forblitz",
+    "page_url": "https://forblitz.ru/mods/crew-voices/voiceover-crew-the-singularity-dead-by-daylight/28182/",
+    "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_singulyarnost_dead_by_daylight.bnk.dvpl",
+    "preview_url": ""
   }
 ]
