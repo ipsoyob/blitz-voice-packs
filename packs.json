@@ -72,7 +72,7 @@
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_dzho_barbaro.bnk.dvpl",
     "preview_url": "",
-    "page_url": "https://forblitz.ru/mods/sounds/voiceover-crew-joe-barbaro/28176"
+    "page_url": "https://forblitz.ru/mods/crew-voices/voiceover-crew-joe-barbaro/28176/"
   },
   {
     "name": "Kafka. Honkai: Star Rail",
@@ -80,7 +80,7 @@
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_kafka_honkai_star_rail.bnk.dvpl",
     "preview_url": "",
-    "page_url": "https://forblitz.ru/mods/sounds/crew-voiceover-kafka-honkai-star-rail/28173"
+    "page_url": "https://forblitz.ru/mods/crew-voices/crew-voiceover-kafka-honkai-star-rail/28173/"
   },
   {
     "name": "Lappland из Arknights",
@@ -88,7 +88,7 @@
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_lappland_iz_arknights.bnk.dvpl",
     "preview_url": "",
-    "page_url": "https://forblitz.ru/mods/sounds/crewvoiceover-lappland-from-arknights/28171"
+    "page_url": "https://forblitz.ru/mods/crew-voices/crewvoiceover-lappland-from-arknights/28171/"
   },
   {
     "name": "Coldshot» Arknights",
@@ -96,7 +96,7 @@
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_coldshot_arknights.bnk.dvpl",
     "preview_url": "",
-    "page_url": "https://forblitz.ru/mods/sounds/crew-voice-acting-coldshot-arknights/28120"
+    "page_url": "https://forblitz.ru/mods/crew-voices/crew-voice-acting-coldshot-arknights/28120/"
   },
   {
     "name": "от стримера DOLF_HASKIN",
@@ -856,7 +856,7 @@
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_ozvuchka_medoed_honeybadger.bnk.dvpl",
     "preview_url": "",
-    "page_url": "https://forblitz.ru/mods/sounds/voiceover-honey-badger/9914"
+    "page_url": "https://forblitz.ru/mods/sounds/voiceover-honey-badger-9927/9927"
   },
   {
     "name": "Озвучка «Sensei - Says",
@@ -1239,28 +1239,32 @@
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_kal_39_tsit_the_esperanta_iz_arknights.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/crew-voices/crew-voiceover-kal-tsit-the-esperanta-from-arknights/28190/"
   },
   {
     "name": "Спрингтрап (EN)",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_springtrap_en.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/crew-voices/crew-voiceover-springtrap-en/28189/"
   },
   {
     "name": "Kei. Blue Archive",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_kei_blue_archive.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/crew-voices/crew-voiceover-kei-blue-archive/28187/"
   },
   {
     "name": "Дотторе» из Genshin impact",
     "description": "Озвучка с ForBlitz",
     "source": "forblitz",
     "url": "https://github.com/ipsoyob/blitz-voice-packs/releases/download/packs-storage/fb_dottore_iz_genshin_impact.bnk.dvpl",
-    "preview_url": ""
+    "preview_url": "",
+    "page_url": "https://forblitz.ru/mods/crew-voices/crew-voiceover-dottore-from-genshin-impact/28175/"
   },
   {
     "name": "Trigger (Zenless Zone Zero) [EN]",
