@@ -3,11 +3,11 @@
   "reviews_url": "https://t.me/putin_blitz/145",
   "promo": {
     "enabled": true,
-    "badge": "НА ЗАКАЗ",
-    "title": "Заказать свой\nпак озвучки от 200 ₽",
-    "btn_text": "Перейти →",
-    "url": "https://t.me/hqxyx?text=Привет!%20Хочу%20заказать%20свой%20пак%20озвучки:%0A1.%20Кого/что%20озвучиваем:%20%0A2.%20Платформа%20(ПК%20или%20Android):%20",
+    "badge": "🎄 2027",
+    "title": "С наступающим Новым годом!\nСпасибо, что вы с нами ⚡",
+    "btn_text": "В канал →",
+    "url": "https://t.me/putin_blitz",
     "image_url": "https://github.com/ipsoyob/blitz-voice-packs/raw/refs/heads/main/promo_collab_cyan.jpeg",
-    "accent_hex": "#8B5CF6"
+    "accent_hex": "#10B981"
   }
 }
